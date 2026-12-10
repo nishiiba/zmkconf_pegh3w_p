@@ -42,8 +42,8 @@ zmk,battery = &non_lipo_battery;
 
     encoder1: encoder1 {
         compatible = "alps,ec11";
-        a-gpios = <&gpio0 22 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        b-gpios = <&gpio0 23 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+        a-gpios = <&gpio0 22 (GPIO_ACTIVE_LOW)>;
+        b-gpios = <&gpio0 23 (GPIO_ACTIVE_LOW)>;
 
         steps = <24>;
         status = "okay";
@@ -51,17 +51,17 @@ zmk,battery = &non_lipo_battery;
 
     encoder2: encoder2 {
         compatible = "alps,ec11";
-        a-gpios = <&gpio0 18 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        b-gpios = <&gpio0 11 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+        a-gpios = <&gpio0 18 (GPIO_ACTIVE_LOW)>;
+        b-gpios = <&gpio0 11 (GPIO_ACTIVE_LOW)>;
 
         steps = <24>;
         status = "okay";
     };
     encoder3: encoder3 {
         compatible = "alps,ec11";
-        a-gpios = <&gpio0 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        b-gpios = <&gpio0 5 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        steps = <24>;
+        a-gpios = <&gpio0 0 (GPIO_ACTIVE_LOW)>;
+        b-gpios = <&gpio0 5 (GPIO_ACTIVE_LOW)>;
+        steps = <48>;
         status = "okay";
     };
 
@@ -69,7 +69,7 @@ zmk,battery = &non_lipo_battery;
     sensors: sensors {
         compatible = "zmk,keymap-sensors";
         sensors = <&encoder1>, <&encoder2>, <&encoder3>;
-        triggers-per-rotation = <6>;
+        triggers-per-rotation = <12>;
     };
 
     non_lipo_battery: non_lipo_battery {
