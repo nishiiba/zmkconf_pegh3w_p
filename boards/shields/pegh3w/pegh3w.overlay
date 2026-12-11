@@ -45,7 +45,7 @@ zmk,battery = &non_lipo_battery;
         a-gpios = <&gpio0 22 (GPIO_ACTIVE_LOW)>;
         b-gpios = <&gpio0 23 (GPIO_ACTIVE_LOW)>;
 
-        steps = <24>;
+        steps = <48>;
         status = "okay";
     };
 
@@ -54,7 +54,7 @@ zmk,battery = &non_lipo_battery;
         a-gpios = <&gpio0 18 (GPIO_ACTIVE_LOW)>;
         b-gpios = <&gpio0 11 (GPIO_ACTIVE_LOW)>;
 
-        steps = <24>;
+        steps = <48>;
         status = "okay";
     };
     encoder3: encoder3 {
